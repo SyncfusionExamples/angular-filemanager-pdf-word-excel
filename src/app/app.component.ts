@@ -4,6 +4,7 @@ import { DocumentEditorContainerComponent } from '@syncfusion/ej2-angular-docume
 import { DialogComponent } from '@syncfusion/ej2-angular-popups';
 
 @Component({
+  standalone: false,
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.css']
